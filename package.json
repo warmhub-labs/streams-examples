@@ -1,0 +1,27 @@
+{
+  "name": "streams-examples",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Worked examples and trials for Streams agents, built on @warmhub/streams-kit.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.12.0",
+    "@warmhub/sdk-ts": "^0.168.0",
+    "@warmhub/streams-kit": "^0.3.1"
+  },
+  "devDependencies": {
+    "@shiftlabs/markit": "0.8.0",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.0"
+  }
+}

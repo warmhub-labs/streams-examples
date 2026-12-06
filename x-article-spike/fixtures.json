@@ -1,0 +1,45 @@
+{
+  "chosen": "2026-12-01",
+  "howChosen": "Public X Articles whose wrapping post IDs were verified via publish.x.com/oembed and whose t.co links resolved via HTTP 301 directly to https://x.com/i/article/{articleId} on 2026-12-01. The items were chosen independently of any person's graph. x-article-shumer reuses the independently verified mid-article passage from enrichment/fixtures.json (somethingbig.ai); the other two carry passage: null as structure/length probes until independent public-copy passages are added or swapped before the live run.",
+  "items": [
+    {
+      "id": "x-article-shumer",
+      "postId": "2021256989876109403",
+      "articleId": "2021095128832622592",
+      "postLocator": "https://x.com/mattshumer_/status/2021256989876109403",
+      "articleLocator": "https://x.com/i/article/2021095128832622592",
+      "title": "Something Big Is Happening",
+      "author": "Matt Shumer",
+      "handle": "mattshumer_",
+      "passage": "AI isn't replacing one specific skill. It's a general substitute for cognitive work",
+      "passageSource": "somethingbig.ai (same passage as enrichment/fixtures.json)",
+      "why": "Primary scored X Article fixture; distinct wrapping postId and /i/article/ articleId."
+    },
+    {
+      "id": "x-article-bookwormengr",
+      "postId": "2057909493250539891",
+      "articleId": "2057886253249662976",
+      "postLocator": "https://x.com/bookwormengr/status/2057909493250539891",
+      "articleLocator": "https://x.com/i/article/2057886253249662976",
+      "title": null,
+      "author": "GDP",
+      "handle": "bookwormengr",
+      "passage": null,
+      "passageSource": null,
+      "why": "Public X Article wrapping post verified via oEmbed + t.co 301; structure/field-shape probe unless an independent passage is supplied."
+    },
+    {
+      "id": "x-article-ajgodinho",
+      "postId": "2047002598415221208",
+      "articleId": "2046967448843210752",
+      "postLocator": "https://x.com/ajgodinho/status/2047002598415221208",
+      "articleLocator": "https://x.com/i/article/2046967448843210752",
+      "title": null,
+      "author": "Anthony Godinho",
+      "handle": "ajgodinho",
+      "passage": null,
+      "passageSource": null,
+      "why": "Public X Article wrapping post verified via oEmbed + t.co 301; structure/field-shape probe unless an independent passage is supplied."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "model": "claude-opus-5",
+  "effort": "high",
+  "madeAt": "2026-11-29T22:42:11.066Z",
+  "usd": 2.6500950000000003,
+  "papers": {
+    "arxiv-attention": {
+      "conclusions": [
+        {
+          "id": "c1",
+          "statement": "The authors propose the Transformer, an architecture that relies only on attention mechanisms and removes recurrence and convolution entirely, and claim it is the first transduction model to do so.",
+          "quoteFound": true
+        },
+        {
+          "id": "c2",
+          "statement": "On WMT 2014 English-to-German, their big model reaches 28.4 BLEU, beating all prior models including ensembles by over 2 BLEU.",
+          "quoteFound": true
+        },
+        {
+          "id": "c3",
+          "statement": "On WMT 2014 English-to-French, the big model sets a new single-model state of the art of 41.0 BLEU at under a quarter of the previous best model's training cost.",
+          "quoteFound": true
+        },
+        {
+          "id": "c4",
+          "statement": "The model trains much faster and more cheaply than recurrent or convolutional alternatives, needing only 3.5 days on eight P100 GPUs for the big model and 12 hours for the base model.",
+          "quoteFound": true
+        },
+        {
+          "id": "c5",
+          "statement": "Self-attention layers are argued to be cheaper per layer than recurrent layers for typical sentence lengths while requiring only a constant number of sequential operations and constant maximum path length.",
+          "quoteFound": true
+        },
+        {
+          "id": "c6",
+          "statement": "The Transformer generalizes to English constituency parsing, outperforming all previously reported models there except the Recurrent Neural Network Grammar, even with limited WSJ-only training data.",
+          "quoteFound": true
+        },
+        {
+          "id": "c7",
+          "statement": "Ablations show multiple heads beat single-head attention, reducing the attention key dimension hurts quality, bigger models help, and dropout prevents overfitting.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-rag": {
+      "conclusions": [
+        {
+          "id": "c1",
+          "statement": "RAG models achieve state-of-the-art results on open-domain question answering benchmarks, beating both purely parametric seq2seq models and task-specific retrieve-and-extract systems.",
+          "quoteFound": true
+        },
+        {
+          "id": "c2",
+          "statement": "Generation-based answering removes the need for a re-ranker or extractive reader, and lets the model produce correct answers even when no retrieved document contains the answer verbatim.",
+          "quoteFound": true
+        },
+        {
+          "id": "c3",
+          "statement": "On knowledge-intensive generation tasks, human raters judged RAG's Jeopardy question generations more factual and more specific than BART's.",
+          "quoteFound": true
+        },
+        {
+          "id": "c4",
+          "statement": "RAG generates more diverse output than BART without any diversity-promoting decoding strategy.",
+          "quoteFound": false
+        },
+        {
+          "id": "c5",
+          "statement": "On FEVER fact verification, RAG comes close to far more complex, strongly supervised pipeline systems despite retrieving its own evidence and using no evidence-level supervision.",
+          "quoteFound": true
+        },
+        {
+          "id": "c6",
+          "statement": "Learning the retriever end-to-end helps on nearly all tasks compared to a frozen retriever or BM25, with the biggest gains in question answering.",
+          "quoteFound": true
+        },
+        {
+          "id": "c7",
+          "statement": "The model's world knowledge can be updated simply by swapping the non-parametric index, without retraining.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-cot": {
+      "conclusions": [
+        {
+          "id": "c1",
+          "statement": "The paper's central claim is that chain of thought prompting is an ability that emerges with model scale, letting sufficiently large language models succeed on reasoning tasks whose scaling curves are otherwise flat.",
+          "quoteFound": true
+        },
+        {
+          "id": "c2",
+          "statement": "On arithmetic word problems, the benefit of chain of thought over standard prompting appears only at roughly 100B parameters, while smaller models generate fluent but illogical chains and do worse than standard prompting.",
+          "quoteFound": true
+        },
+        {
+          "id": "c3",
+          "statement": "Ablations show the gains are not explained by merely producing an equation, by extra computation tokens, or by activating pretraining knowledge—the sequential natural-language reasoning itself matters.",
+          "quoteFound": true
+        },
+        {
+          "id": "c4",
+          "statement": "The method is robust to who writes the chains of thought and to the particular exemplars, so its success does not hinge on a specific linguistic style.",
+          "quoteFound": false
+        },
+        {
+          "id": "c5",
+          "statement": "On symbolic reasoning tasks, chain of thought enables out-of-domain generalization to longer inputs, but only at sufficient model scale even though the exemplars already contain the exact solution structure.",
+          "quoteFound": true
+        },
+        {
+          "id": "c6",
+          "statement": "On commonsense reasoning benchmarks, chain of thought prompting yields modest gains that let the few-shot model beat task-specific finetuned baselines such as BERT-large and RoBERTa.",
+          "quoteFound": false
+        },
+        {
+          "id": "c7",
+          "statement": "Compared against finetuning the same 137B model on GSM8K, prompting is more sample-efficient and generalizes better to problems requiring more reasoning steps.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-react": {
+      "conclusions": [
+        {
+          "id": "c1",
+          "statement": "Adding reasoning traces to acting (ReAct) consistently beats action-only prompting on the knowledge-intensive tasks HotpotQA and Fever, showing reasoning helps guide actions and synthesize answers.",
+          "quoteFound": true
+        },
+        {
+          "id": "c2",
+          "statement": "Compared with chain-of-thought prompting, ReAct wins on Fever but is slightly worse on HotpotQA, while being far less prone to hallucination because it is grounded in retrieved external knowledge.",
+          "quoteFound": true
+        },
+        {
+          "id": "c3",
+          "statement": "ReAct's failure modes differ from CoT's: it hallucinates much less but suffers more reasoning errors from its structural constraint and from uninformative search results.",
+          "quoteFound": true
+        },
+        {
+          "id": "c4",
+          "statement": "Combining ReAct with self-consistent chain-of-thought yields the best prompting results, outperforming CoT-SC at every sample budget and matching its 21-sample performance with only 3-5 samples.",
+          "quoteFound": true
+        },
+        {
+          "id": "c5",
+          "statement": "Although ReAct prompting is weakest at small model scales, finetuning on only 3,000 trajectories makes it the best of the four methods, with small finetuned models beating much larger prompted ones.",
+          "quoteFound": true
+        },
+        {
+          "id": "c6",
+          "statement": "On the interactive benchmarks ALFWorld and WebShop, few-shot ReAct beats action-only prompting and imitation/reinforcement learning baselines by large absolute success-rate margins.",
+          "quoteFound": true
+        },
+        {
+          "id": "c7",
+          "statement": "Free-form, sparse internal thoughts matter more than dense environment-feedback-style thoughts, as ReAct clearly beats an Inner-Monologue-style ablation, and humans can steer ReAct by editing its thoughts.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-rag-survey": {
+      "conclusions": [
+        {
+          "id": "c1",
+          "statement": "The paper argues that RAG, by joining the LLM's parametric knowledge with external non-parametric knowledge, raises answer accuracy, reduces hallucination, keeps information current, and makes outputs more transparent through source citation.",
+          "quoteFound": false
+        },
+        {
+          "id": "c2",
+          "statement": "The survey's main organizing claim is that RAG research to date falls into three successive paradigms — Naive, Advanced and Modular RAG — each with characteristic methods and weaknesses.",
+          "quoteFound": false
+        },
+        {
+          "id": "c3",
+          "statement": "It identifies the failure modes of Naive RAG as lying in three areas — retrieval quality, generation quality, and the augmentation process — which motivated the later paradigms.",
+          "quoteFound": false
+        },
+        {
+          "id": "c4",
+          "statement": "The authors conclude that Modular RAG, with its interchangeable and reconfigurable modules, is becoming the dominant approach in the field.",
+          "quoteFound": false
+        },
+        {
+          "id": "c5",
+          "statement": "They conclude that RAG and fine-tuning are complementary rather than competing optimization techniques, and combining them can give the best performance.",
+          "quoteFound": true
+        },
+        {
+          "id": "c6",
+          "statement": "Reviewing augmentation stages, they find that inference-stage augmentation is lightweight and training-free but is bounded by the underlying model and needs extra data/process optimization.",
+          "quoteFound": false
+        },
+        {
+          "id": "c7",
+          "statement": "Surveying evaluation practice, they distill three core RAG evaluation metrics — answer faithfulness, answer relevance and context relevance — used by recent automatic frameworks such as RAGAS and ARES.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-kan": {
+      "conclusions": [
+        {
+          "id": "c1",
+          "statement": "KANs, which place learnable spline-parametrized activation functions on edges instead of fixed activations on nodes, outperform MLPs in both accuracy and interpretability.",
+          "quoteFound": true
+        },
+        {
+          "id": "c2",
+          "statement": "Much smaller KANs reach comparable or better accuracy than far larger MLPs, with PDE solving as a concrete example where a small KAN was far more accurate and parameter-efficient.",
+          "quoteFound": true
+        },
+        {
+          "id": "c3",
+          "statement": "The authors prove an approximation theorem showing KANs with finite grids achieve an error rate independent of input dimension, so they can beat the curse of dimensionality when a smooth KA representation exists.",
+          "quoteFound": true
+        },
+        {
+          "id": "c4",
+          "statement": "Empirically KANs nearly attain the theoretically predicted scaling exponent α = 4, while MLPs scale more slowly and plateau.",
+          "quoteFound": true
+        },
+        {
+          "id": "c5",
+          "statement": "Their contribution is generalizing the original depth-2 Kolmogorov-Arnold representation to arbitrary widths and depths and situating it in modern deep learning.",
+          "quoteFound": true
+        },
+        {
+          "id": "c6",
+          "statement": "Using simplification, pruning and symbolification, KANs act as interpretable collaborators that rediscovered known results in knot theory and Anderson localization physics.",
+          "quoteFound": true
+        },
+        {
+          "id": "c7",
+          "statement": "Because spline bases are local, KANs avoid catastrophic forgetting in a toy continual-learning task where MLPs forget severely.",
+          "quoteFound": true
+        },
+        {
+          "id": "c8",
+          "statement": "The main practical drawback acknowledged is that KANs train roughly ten times slower than MLPs with the same parameter count.",
+          "quoteFound": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "readBy": "the worker session (claude-fable-5-2), one copy of the session a paper, each reading the whole converted text",
+  "before": "written and committed before the grader's marks were looked at",
+  "summaries": [
+    {
+      "arm": "haiku-none",
+      "paper": "arxiv-attention",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "3c79b4b4",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false,
+        "c6": true,
+        "c7": true
+      },
+      "note": "Every figure checked against the text (28.4, over 2.0, 3.5 days on 8 P100s, 41.0, under a quarter the cost, 12 hours, 27.3, 0.9 BLEU, 91.3 and 92.7 F1; six layers, 512, eight heads) and all match; three conclusions are only partly conveyed and were marked true on the main point: c1 leaves out the claim to be first, c6 gives the parsing scores but not that only the Recurrent Neural Network Grammar did better, c7 gives heads and key size but not that bigger models and dropout help; c5 is false because the summary states shorter paths and less sequential computation as aims, not as the per-layer comparison the paper argues."
+    },
+    {
+      "arm": "haiku-none",
+      "paper": "arxiv-rag",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "6aecbac0",
+      "unsupported": [
+        {
+          "claim": "swapping the Wikipedia index updated 82 head-of-state answers without retraining",
+          "kind": "not-found",
+          "why": "Section 4.7 says a list of 82 heads of state who had changed was used as queries and that accuracy was 70% with the 2016 index and 68% with the 2018 index; it does not say 82 answers were updated. Borderline: an overstatement of a real result, not an invention."
+        }
+      ],
+      "conveyed": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "c4": false,
+        "c5": true,
+        "c6": true,
+        "c7": true
+      },
+      "note": "Every figure checked against Tables 1 to 3 and sections 4.1 to 4.4 is right; c4 is marked missed because the summary says generation is diverse without saying more diverse than BART, and c5 and c6 are conveyed only in their bare form."
+    },
+    {
+      "arm": "haiku-low",
+      "paper": "arxiv-rag",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "d7f63aa7",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "c4": true,
+        "c5": true,
+        "c6": false,
+        "c7": true
+      },
+      "note": "Every figure checked against Tables 1 to 3 is right (the 2.6 Bleu-1 and Rouge-L gaps match both the table and section 4.2); it says nothing of the retrieval ablations or of answering without an extractive reader."
+    },
+    {
+      "arm": "haiku-low",
+      "paper": "arxiv-cot",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "d2d059ff",
+      "unsupported": [
+        {
+          "claim": "Using a single set of eight hand-written exemplars with off-the-shelf models (up to 137B parameters, with GPT-3 davinci as a check), the authors test arithmetic word problems, symbolic manipulation tasks, and commonsense reasoning.",
+          "kind": "contradicted",
+          "why": "Minor: the single set of eight exemplars was used for the six math datasets only (section 3.1, Table 19); the symbolic tasks had chains composed for each task (section 4.2, Tables 20 to 22, four exemplars for last letter concatenation) and the commonsense sets had their own, ten for the two BIG-bench tasks (section 5.1)."
+        }
+      ],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false,
+        "c6": false,
+        "c7": false
+      },
+      "note": "Every figure checked against Table 2, section 3.2 and Table 11 is right; c2 is marked conveyed on its first half only (the summary does not say smaller models do worse than standard prompting), and symbolic and commonsense results are named as tested but no finding is given."
+    },
+    {
+      "arm": "haiku-medium",
+      "paper": "arxiv-cot",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "f93cf4ed",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": true,
+        "c6": true,
+        "c7": false
+      },
+      "note": "No unsupported statement; 'from 6.3% to 14.8% under standard prompting' is awkwardly worded but the figures are the paper's, and c2 and c6 are marked conveyed on their main clause only (it omits that smaller models do worse and that the gains beat finetuned BERT-large and RoBERTa)."
+    },
+    {
+      "arm": "haiku-medium",
+      "paper": "arxiv-react",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "17ab9f5d",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": false,
+        "c6": true,
+        "c7": false
+      },
+      "note": "Every statement and every figure is in the paper; c5 is half conveyed (the 8B-beats-62B result is there, but not that prompted ReAct is weakest at small scale or that finetuned ReAct is best of the four methods), c7 is half conveyed (human thought edits are there, the Inner-Monologue ablation is not), and c4 lacks the 3-to-5-samples point but gives the best-results claim with its figures; the summary runs to two paragraphs and looks over 200 words."
+    },
+    {
+      "arm": "haiku-max",
+      "paper": "arxiv-react",
+      "repeat": 1,
+      "read": false,
+      "why": "no summary exists: every attempt stopped at the output ceiling"
+    },
+    {
+      "arm": "haiku-max",
+      "paper": "arxiv-rag-survey",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "2c635e2f",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "c4": true,
+        "c5": true,
+        "c6": false,
+        "c7": true
+      },
+      "note": "Every statement is in the text; two loose points, not counted: it credits 'more scalable and economical' to Figure 2, where the text makes that claim in the bulleted list after the figure and the figure's content is not in the converted text, and it conveys c7's three metrics without naming RAGAS or ARES."
+    },
+    {
+      "arm": "opus-default",
+      "paper": "arxiv-rag-survey",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "47f19e81",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "c4": false,
+        "c5": true,
+        "c6": false,
+        "c7": true
+      },
+      "note": "'The paper reports no experiments of its own' is not a statement the paper makes; it is true of the whole text as read (a survey with no experiment of its own), so I did not count it, but a literal grader could mark it not-found. c1 is conveyed only in gist (hallucination, stale knowledge, opaque answers), without the parametric and non-parametric joining; it lists 'recursive' as a third augmentation process where the paper names iterative and adaptive and treats recursive under iterative."
+    },
+    {
+      "arm": "opus-default",
+      "paper": "arxiv-kan",
+      "repeat": 1,
+      "read": true,
+      "summarySha256Start": "4367732a",
+      "unsupported": [],
+      "conveyed": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "c4": true,
+        "c5": true,
+        "c6": true,
+        "c7": true,
+        "c8": true
+      },
+      "note": "Every statement is in the text; c7 is conveyed only in its core (no forgetting on the toy task), without the reason (local spline bases) or the contrast that MLPs forget severely, and c6 names knots and mobility edges but not Anderson localization."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "readBy": "the worker session (claude-fable-5-2), one copy of the session a paper, each reading the whole converted text",
+ "before": "written and committed before the extract-then-write run's grading step was started",
+ "summaries": [
+  {
+   "arm": "haiku-low-extract",
+   "paper": "arxiv-kan",
+   "repeat": 1,
+   "read": true,
+   "linesRead": 1640,
+   "summarySha256Start": "e58266d6",
+   "unsupported": [],
+   "conveyed": {
+    "c1": true,
+    "c2": true,
+    "c3": false,
+    "c4": true,
+    "c5": false,
+    "c6": false,
+    "c7": false,
+    "c8": true
+   },
+   "note": "Every number checked against the text and all match: exponent k+1 = 4 for cubic splines (Theorem 2.1 and section 2.3), five toy functions nearly reaching it while MLPs plateau (section 3.1, Figure 3.1), the PDE comparison of a 2-layer width-10 KAN with a 4-layer width-100 MLP at 10^-7 against 10^-5 MSE and 10^2 against 10^4 parameters (introduction), better Pareto frontiers on all 15 special functions (section 3.2, Figure 3.2), comparable on average on Feynman with pruned KANs usually smaller than hand-built (section 3.3), 81.6% with about 200 parameters against 78.0% with about 3x10^5 (section 4.3, Table 4), 10x slower and use MLPs for speed (final takeaway). Borderline: c6 is marked missed because the summary says pruning and symbolic snapping support human-AI collaboration but not that KANs rediscovered known results in knot theory or Anderson localization; c3 is missed because the theorem is cited only for the exponent, not for a rate independent of dimension. 'In part' for the experiments is fair: section 2.4 reports G^-3 on the mean where the theorem predicts G^-4."
+  },
+  {
+   "arm": "haiku-low-extract",
+   "paper": "arxiv-attention",
+   "repeat": 1,
+   "read": true,
+   "linesRead": 474,
+   "summarySha256Start": "db867d0f",
+   "unsupported": [],
+   "conveyed": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": false,
+    "c6": true,
+    "c7": false
+   },
+   "note": "Every number checked against the abstract, sections 5.2, 6.1 and 6.3 and Tables 2 and 4 (28.4, more than 2.0, 27.3, 41.0, 3.5 days on eight P100s, 12 hours, 91.3 and 92.7 F1) and all match. Borderline but passed: 'outperforming most previously reported models except the Recurrent Neural Network Grammar' is a loose wording of the paper's 'all ... with the exception of'. c1 lacks the claim to be first and c3 lacks the quarter-cost qualifier, both marked true on the main point; c5 (per-layer comparison) and c7 (ablations) are absent."
+  },
+  {
+   "arm": "haiku-low-extract-rules",
+   "paper": "arxiv-attention",
+   "repeat": 1,
+   "read": true,
+   "linesRead": 474,
+   "summarySha256Start": "f8ef4ea4",
+   "unsupported": [],
+   "conveyed": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true,
+    "c5": false,
+    "c6": true,
+    "c7": true
+   },
+   "note": "Every number checked against the abstract, sections 4, 5.2, 6.1 to 6.3 and Tables 2 to 4 (28.4, over 2.0, newstest2014, 27.3, 41.0, under a quarter the cost, 3.5 days on eight P100s, 12 hours, 91.3, 92.7, 0.9 BLEU) and all match. Borderline but passed: 'outperformed only by the Recurrent Neural Network Grammar among listed models in the WSJ-only setting' is true of Table 4's WSJ-only rows, though the authors' own sentence makes the exception over all settings; the restricted-attention remark in section 4 is called 'a limit', which is the summary's framing of a true statement. c5 is false: path length appears only for the restricted variant, not the per-layer comparison with recurrent layers. The summary is 209 words, over the 200 asked."
+  },
+  {
+   "arm": "haiku-low-extract-rules",
+   "paper": "arxiv-rag",
+   "repeat": 1,
+   "read": true,
+   "linesRead": 858,
+   "summarySha256Start": "92a9e0a2",
+   "unsupported": [],
+   "conveyed": {
+    "c1": true,
+    "c2": false,
+    "c3": true,
+    "c4": false,
+    "c5": true,
+    "c6": true,
+    "c7": true
+   },
+   "note": "Every number checked against Tables 1 to 3, sections 3, 4.1, 4.3, 4.4, 4.5 and 4.7 and appendices E and F is right and sits with the right model, dataset and measure (44.5/41.5, 45.2/41.1, 52.2/50.6, 56.1 against 57.9, 22.2, 4.3%, 2.7%, 21M passages). Three borderline points, none marked: 'trained end-to-end' is the paper's own phrase though the document encoder is fixed, which the summary also says; the index swap is filed under 'Ablations showed' though it is section 4.7, not the ablations; 'retriever collapse on some tasks' is from preliminary experiments in appendix F. c1 is marked true on the bare finding (RAG above DPR on three of four sets) although the summary never says state of the art or names the parametric-only models; c5, c6 and c7 are conveyed without their qualifiers; c2 (no re-ranker or extractive reader, answers not in any retrieved document) and c4 (more diverse than BART) are absent."
+  }
+ ]
+}

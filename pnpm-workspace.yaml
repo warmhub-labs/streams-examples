@@ -1,0 +1,5 @@
+# Install scripts for these two are not run. Everything here works without
+# them; set one to true only if a tool starts failing for want of its binary.
+allowBuilds:
+  esbuild: false
+  workerd: false

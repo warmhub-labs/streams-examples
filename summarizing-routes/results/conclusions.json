@@ -1,0 +1,2128 @@
+{
+  "papers": {
+    "arxiv-attention": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The authors propose the Transformer, an architecture that relies only on attention mechanisms and removes recurrence and convolution entirely, and claim it is the first transduction model to do so.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "On WMT 2014 English-to-German, their big model reaches 28.4 BLEU, beating all prior models including ensembles by over 2 BLEU.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "On WMT 2014 English-to-French, the big model sets a new single-model state of the art of 41.0 BLEU at under a quarter of the previous best model's training cost.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "The model trains much faster and more cheaply than recurrent or convolutional alternatives, needing only 3.5 days on eight P100 GPUs for the big model and 12 hours for the base model.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Self-attention layers are argued to be cheaper per layer than recurrent layers for typical sentence lengths while requiring only a constant number of sequential operations and constant maximum path length.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The Transformer generalizes to English constituency parsing, outperforming all previously reported models there except the Recurrent Neural Network Grammar, even with limited WSJ-only training data.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Ablations show multiple heads beat single-head attention, reducing the attention key dimension hurts quality, bigger models help, and dropout prevents overfitting.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Across two machine translation benchmarks, the purely attention-based Transformer architecture delivers higher translation quality alongside greater parallelizability and substantially shorter training times.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "On the WMT 2014 English-to-German translation benchmark, the large Transformer sets a new state of the art of 28.4 BLEU, beating every prior published model and ensemble by more than 2.0 BLEU.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "On the WMT 2014 English-to-French translation benchmark, the large Transformer reaches 41.0 BLEU, surpassing all earlier published single models while using under a quarter of the previous top model's training compute.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Beyond translation, the Transformer transfers effectively to English constituency parsing under both large-scale and data-limited training regimes.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Unlike recurrent layers that require O(n) sequential steps, a self-attention layer links every pair of sequence positions in a constant number of sequential operations.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Architecture ablations indicate that multi-head attention outperforms single-head attention by 0.9 BLEU at the optimal configuration, though adding too many heads also degrades quality.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Inspection of the learned attention weights suggests that individual attention heads specialize in distinct functions and often capture syntactic and semantic sentence structure.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-rag": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "RAG models achieve state-of-the-art results on open-domain question answering benchmarks, beating both purely parametric seq2seq models and task-specific retrieve-and-extract systems.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Generation-based answering removes the need for a re-ranker or extractive reader, and lets the model produce correct answers even when no retrieved document contains the answer verbatim.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "On knowledge-intensive generation tasks, human raters judged RAG's Jeopardy question generations more factual and more specific than BART's.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "RAG generates more diverse output than BART without any diversity-promoting decoding strategy.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "On FEVER fact verification, RAG comes close to far more complex, strongly supervised pipeline systems despite retrieving its own evidence and using no evidence-level supervision.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Learning the retriever end-to-end helps on nearly all tasks compared to a frozen retriever or BM25, with the biggest gains in question answering.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "The model's world knowledge can be updated simply by swapping the non-parametric index, without retraining.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Fine-tuned RAG models set a new state-of-the-art on three open-domain question answering benchmarks, outperforming both purely parametric sequence-to-sequence models and task-specific retrieve-and-extract architectures.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Because RAG generates rather than extracts answers, it can still produce correct answers even when the answer does not appear in any retrieved document, achieving 11.8% accuracy in such cases on Natural Questions.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "On knowledge-intensive language generation tasks, RAG produces outputs that are more factual, specific, and diverse than those of a state-of-the-art purely parametric sequence-to-sequence baseline.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "On 3-way FEVER fact verification, RAG achieves accuracy within 4.3% of complex, domain-specific state-of-the-art pipeline systems without requiring intermediate retrieval supervision.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Jointly learning the retriever improves performance over a frozen retriever across all evaluated tasks, with the largest gains occurring in question answering.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "RAG's factual predictions can be effectively updated as world knowledge changes simply by replacing its non-parametric document index without retraining the model.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-cot": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The paper's central claim is that chain of thought prompting is an ability that emerges with model scale, letting sufficiently large language models succeed on reasoning tasks whose scaling curves are otherwise flat.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "On arithmetic word problems, the benefit of chain of thought over standard prompting appears only at roughly 100B parameters, while smaller models generate fluent but illogical chains and do worse than standard prompting.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Ablations show the gains are not explained by merely producing an equation, by extra computation tokens, or by activating pretraining knowledge—the sequential natural-language reasoning itself matters.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "The method is robust to who writes the chains of thought and to the particular exemplars, so its success does not hinge on a specific linguistic style.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "On symbolic reasoning tasks, chain of thought enables out-of-domain generalization to longer inputs, but only at sufficient model scale even though the exemplars already contain the exact solution structure.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "On commonsense reasoning benchmarks, chain of thought prompting yields modest gains that let the few-shot model beat task-specific finetuned baselines such as BERT-large and RoBERTa.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Compared against finetuning the same 137B model on GSM8K, prompting is more sample-efficient and generalizes better to problems requiring more reasoning steps.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Empirical evaluations across arithmetic, symbolic, and commonsense reasoning show that chain of thought prompting substantially improves accuracy on multiple datasets where standard few-shot prompting is inadequate.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Chain of thought prompting outperforms standard prompting only in large language models around 100B parameters, whereas smaller models generate fluent but illogical chains of thought that perform worse than standard prompting.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Ablation studies show that chain of thought prompting outperforms both variable-compute-only and thought-after-answer prompting, while equation-only prompting outperforms it only on easier math datasets where standard prompting already achieves strong results.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "The gains from chain of thought prompting over standard prompting are robust across prompts written by different human annotators and across an alternative set of few-shot exemplars.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Adding an external calculator to evaluate equations significantly improves math word problem performance for both chain of thought prompting and its equation-only ablation.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "On symbolic reasoning tasks, chain of thought prompting enables out-of-domain generalization, though sufficient model scale remains necessary even when few-shot exemplars provide exact structural reasoning templates.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Experiments across several commonsense reasoning tasks demonstrate that the natural-language formulation of chain of thought reasoning makes the method generally applicable.",
+          "quoteFound": false
+        }
+      ]
+    },
+    "arxiv-react": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "Adding reasoning traces to acting (ReAct) consistently beats action-only prompting on the knowledge-intensive tasks HotpotQA and Fever, showing reasoning helps guide actions and synthesize answers.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Compared with chain-of-thought prompting, ReAct wins on Fever but is slightly worse on HotpotQA, while being far less prone to hallucination because it is grounded in retrieved external knowledge.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "ReAct's failure modes differ from CoT's: it hallucinates much less but suffers more reasoning errors from its structural constraint and from uninformative search results.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Combining ReAct with self-consistent chain-of-thought yields the best prompting results, outperforming CoT-SC at every sample budget and matching its 21-sample performance with only 3-5 samples.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Although ReAct prompting is weakest at small model scales, finetuning on only 3,000 trajectories makes it the best of the four methods, with small finetuned models beating much larger prompted ones.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "On the interactive benchmarks ALFWorld and WebShop, few-shot ReAct beats action-only prompting and imitation/reinforcement learning baselines by large absolute success-rate margins.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Free-form, sparse internal thoughts matter more than dense environment-feedback-style thoughts, as ReAct clearly beats an Inner-Monologue-style ablation, and humans can steer ReAct by editing its thoughts.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "On HotpotQA and FEVER with access to a Wikipedia API, ReAct outperforms action-only generation models while performing competitively with chain-of-thought (CoT) reasoning.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c2",
+          "statement": "On HotpotQA, ReAct substantially reduces hallucination compared to chain-of-thought prompting, which suffers a much higher false positive rate (14% versus 6%) and has hallucination as its primary failure mode (56%).",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Combining ReAct with self-consistent chain-of-thought prompting yields the strongest prompting performance on both knowledge-intensive benchmarks, with ReAct → CoT-SC performing best on HotpotQA and CoT-SC → ReAct performing best on FEVER.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "On HotpotQA, fine-tuning smaller models (PaLM-8B and PaLM-62B) with 3,000 examples makes ReAct outperform the other three tested methods (Standard, CoT, and Act).",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "On the interactive decision-making benchmarks ALFWorld and WebShop, ReAct prompted with only one or two in-context examples outperforms imitation and reinforcement learning baselines by 34% and 10% in absolute success rate, respectively.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "ReAct beats action-only prompting (Act) on both ALFWorld and WebShop, achieving a 71% average success rate in its best ALFWorld trial compared to 45% for Act and 37% for BUTLER.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "On ALFWorld, ReAct's sparse internal reasoning substantially outperforms Inner-Monologue-style dense external feedback prompting (71% versus 53% overall success rate), with consistent advantages on five of the six task types.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-rag-survey": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The paper argues that RAG, by joining the LLM's parametric knowledge with external non-parametric knowledge, raises answer accuracy, reduces hallucination, keeps information current, and makes outputs more transparent through source citation.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "The survey's main organizing claim is that RAG research to date falls into three successive paradigms — Naive, Advanced and Modular RAG — each with characteristic methods and weaknesses.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "It identifies the failure modes of Naive RAG as lying in three areas — retrieval quality, generation quality, and the augmentation process — which motivated the later paradigms.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "The authors conclude that Modular RAG, with its interchangeable and reconfigurable modules, is becoming the dominant approach in the field.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "They conclude that RAG and fine-tuning are complementary rather than competing optimization techniques, and combining them can give the best performance.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Reviewing augmentation stages, they find that inference-stage augmentation is lightweight and training-free but is bounded by the underlying model and needs extra data/process optimization.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Surveying evaluation practice, they distill three core RAG evaluation metrics — answer faithfulness, answer relevance and context relevance — used by recent automatic frameworks such as RAGAS and ARES.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "RAG integrates LLMs' parametric knowledge with non-parametric external knowledge bases to reduce hallucinations, retrieve timely information, and improve response accuracy.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c2",
+          "statement": "RAG and fine-tuning are complementary rather than mutually exclusive optimization techniques, and combining them can achieve optimal model performance in certain situations.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "The authors organize the evolution of RAG into three main paradigms—Naive RAG, Advanced RAG, and Modular RAG—each characterized by distinct models, techniques, and limitations.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Improving retrieval hit rates alone does not guarantee better overall RAG performance, because the retrieved documents may still fail to match what the large language model requires.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Applying RAG augmentation during the inference stage is lightweight and cost-effective because it leverages strong pre-trained models without requiring additional training.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Existing RAG evaluation efforts primarily focus on three core metrics: answer faithfulness, answer relevance, and context relevance.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Beyond its initial focus on text-based question answering, RAG has expanded horizontally to additional modalities including images, code, structured knowledge, audio, and video.",
+          "quoteFound": false
+        }
+      ]
+    },
+    "arxiv-kan": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "KANs, which place learnable spline-parametrized activation functions on edges instead of fixed activations on nodes, outperform MLPs in both accuracy and interpretability.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Much smaller KANs reach comparable or better accuracy than far larger MLPs, with PDE solving as a concrete example where a small KAN was far more accurate and parameter-efficient.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "The authors prove an approximation theorem showing KANs with finite grids achieve an error rate independent of input dimension, so they can beat the curse of dimensionality when a smooth KA representation exists.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Empirically KANs nearly attain the theoretically predicted scaling exponent α = 4, while MLPs scale more slowly and plateau.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Their contribution is generalizing the original depth-2 Kolmogorov-Arnold representation to arbitrary widths and depths and situating it in modern deep learning.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Using simplification, pruning and symbolification, KANs act as interpretable collaborators that rediscovered known results in knot theory and Anderson localization physics.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Because spline bases are local, KANs avoid catastrophic forgetting in a toy continual-learning task where MLPs forget severely.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c8",
+          "statement": "The main practical drawback acknowledged is that KANs train roughly ten times slower than MLPs with the same parameter count.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Replacing linear weights and fixed node activations with learnable spline-parametrized univariate activation functions on edges enables Kolmogorov-Arnold Networks to outperform Multi-Layer Perceptrons in both accuracy and interpretability.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Much smaller KANs achieve comparable or better accuracy than significantly larger MLPs on data fitting and partial differential equation solving tasks.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "When data contains a compositional structure, KANs overcome the curse of dimensionality and attain substantially faster neural scaling laws than MLPs.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Because KANs use splines, a trained KAN can be scaled up to higher accuracy by refining its spline grids rather than retraining a larger model from scratch.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "By taking advantage of the locality of spline basis functions, KANs exhibit local plasticity that allows them to avoid catastrophic forgetting in continual learning.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Through interactive simplification and visualization, KANs can help scientists rediscover nontrivial mathematical relations in knot theory and phase transition boundaries in condensed matter physics.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "The main current limitation of KANs is slow training, as they typically run about ten times slower than MLPs with the same number of parameters.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37917": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "Standard automated safety judges flag honeypot responses as harmful at rates comparable to genuinely harmful responses, even though a stronger actionability judge and human annotators rate them as far less actionable.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Honeypot responses provoke much weaker agreement among judges than real harmful responses, indicating they occupy regions of output space where judges disagree.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Adding honeypot regularization to existing defenses lowered average attack success rates in most tested configurations, including against adaptive GRPO attacks.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "When jailbreaks do succeed, honeypot-trained models produce substantially less actionable outputs, as measured by the actionability judge across all harmfulness thresholds and corroborated by human ratings.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Honeypot training did not meaningfully damage general benign capabilities, including truthfulness on benign inputs.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "An ablation shows the preference signal specifically changes the kind of harm produced rather than simply causing more refusals, since conditional actionability falls even when harmful ASR rises.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "The approach has limits: it does not reliably help under harmful prefix-tuning attacks, and the most effective honeypots are only moderately rather than maximally non-actionable.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Standard automated harmfulness judges continue to flag the constructed honeypot responses as harmful at high rates, even though the GPT-OSS actionability judge and human annotators rate them as substantially less actionable.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Integrating honeypot regularization into existing safety defenses lowers average attack success rates across most tested models, judges, and attack settings by roughly 12 percentage points (20% relative) in ensemble ASR.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Even when adversarial attacks bypass a defense under a strict StrongREJECT criterion, honeypot regularization substantially reduces the probability that the generated output provides actionable guidance.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "An external human expert annotation study on GRPO jailbreak outputs corroborates the automated evaluation, confirming that honeypot regularization alters the quality of jailbreak failures toward lower actionability.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Honeypot regularization preserves general benign model performance, reducing accuracy by at most about 1.5 percentage points across standard reasoning and knowledge benchmarks.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Ablating the DPO preference strength demonstrates that honeypot regularization primarily reshapes the type of harm produced rather than merely increasing refusals, suppressing actionable detail once harm occurs.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Under stronger harmful prefix-tuning attacks in embedding space, adding honeypots yields mixed robustness effects, degrading performance on Llama 3 8B while substantially improving circuit breaking on Qwen 3 8B.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37881": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "Standard MT measures such as BLEU fail to distinguish literal translations from ones that preserve wordplay, and in fact tend to favour literal translations even when scored against wordplay-preserving human references.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "The authors' proposed location-based measure, which checks whether the annotated pun-bearing span is preserved, correlates very strongly with human judgments (Spearman's 0.95 on both subcorpora).",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Only the location-based measure ranks the non-literal DSGT system correctly between the oracle and the literal runs, while most other measures rank it below literal translations.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "State-of-the-art LLM judges over-detect wordplay, labelling literal translations as containing wordplay far more often than human annotators do.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "On meaning preservation and overall quality, the LLM judges (except Gemini) do not separate high-quality human translations from literal ones.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The paper contributes a large manually annotated English–French pun translation test collection with pun-location annotations and high inter-annotator agreement.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Error analysis shows the location measure does not itself capture meaning preservation, with false positives largely consisting of translations that lose the source meaning, and false negatives mainly caused by missing references.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "The proposed location-based measure correlates substantially more strongly with human evaluations across both the 2023 and 2025 subcorpora than traditional machine translation measures and state-of-the-art LLM-based measures.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Whereas the location-based measure properly ranks the high-performing non-literal DSGT system between professional human translations and literal translations, most other machine translation measures rank it below literal translations, with BLEURT and COMETKiwi placing it only slightly higher.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Frontier LLM judges such as GPT-5.1 and Gemini-3-flash frequently misclassify literal translations as containing wordplay, potentially because of sycophancy or assuming that English source wordplay transfers into French.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c4",
+          "statement": "When judging meaning preservation and overall translation quality, both GPT-5.1 and Gemini-3-flash fail to distinguish high-quality human pun translations from literal translations.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Despite achieving relatively high rank correlation, GEMBA-MQM exhibits a troubling preference for the machine-generated DSGT system over professional human translations.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c6",
+          "statement": "The location-based measure does not fully capture meaning preservation: on the 2025 subcorpus, 92% of its false positives against human wordplay labels (a 5.7% false-positive rate) fail to preserve the original meaning.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c7",
+          "statement": "False negatives of the location-based measure stem mainly from missing reference pun locations rather than morphological variation, with only 10% relative to human wordplay labels resulting from different inflected forms of the same stem.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37942": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "ActGRA, which fits the projection basis to layer activations via QR factorisation, retains a far larger share of the gradient than random projections (45.5% vs 7.3% at rank 128).",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Combining ActGRA with 16-bit shared training/inference weights plus a quantized rounding remainder cuts persistent memory for training a 7B model by 84%, from 113 GiB to 18 GiB.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "The memory savings let PocketRL train a 7B model on a single RTX 5090 and a 27B model on only four, with no CPU offloading, unlike competing code bases.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "PocketRL reduces the cost of RL training steps substantially relative to other code bases, by 78% at 7B and 77% at 27B versus the next cheapest configuration.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "ActGRA matches or exceeds the accuracy of LoGRA and even dense uncompressed training on the six math test sets at both 1.5B and 7B scales.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "PocketRL-7B attains accuracy comparable to other released 7B RLVR models while costing $4.71, under 9% of the next-cheapest released model's training cost.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "The four-bit quantized rounding remainder is necessary and sufficient for BF16 training, matching FP32 master weights while plain BF16 loses substantial accuracy.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "PocketRL cuts the memory needed to train a 7B model by 84%, making it possible to train a 7B model on one RTX 5090 and a 27B model on four RTX 5090s.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Projecting gradients onto a rank-128 basis fitted to layer input activations with ActGRA retains 45% of the gradient compared with 7% for a random projection, and outperforms LoGRA on MATH-500 for the 7B model.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Across six mathematics benchmarks on the 1.5B and 7B models, ActGRA compresses gradients without any observed loss in performance relative to uncompressed dense training.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Using 16-bit BF16 weights together with a four-bit quantized rounding remainder matches the training accuracy of an eight-bit remainder or FP32 master weights, showing that four bits are enough to preserve precision.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "PocketRL trains a competitive 7B model in under 8 hours on a single RTX 5090 for $4.71, which is less than 9% of the training cost of comparable released models.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "On RTX 5090 GPUs, PocketRL lowers the cost of 100 RL steps to $1.40 for 7B and $23.59 for 27B, which is 78% and 77% cheaper than the next lowest-cost RLVR codebases evaluated.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "ActGRA scales to the 27B model, raising Qwen3.8-27B accuracy over the base model by 13.5 percentage points on MATH-500 and by 16.9 points on average across the six mathematics test sets after 100 steps.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37938": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "After a recurrent network is trained to produce a periodic figure-eight trajectory, the MG estimate computed from the activation time series of a single hidden neuron drops to approximately one, the dimension expected for a periodic orbit.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "In synthetic generator experiments where the number of independent phases is known, the MG estimate from one neuron's activation increases with the number of independent phases, consistently across matched repeats.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Freezing the feature extractor of a ResNet-18 reduces both the MG of the weight-norm log and the effective number of directions in which weights are updated.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "A fall in MG cannot by itself be read as evidence of concentrated updates, since pruning lowers MG while updates actually spread over more directions, so an independent measurement is needed.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "In the text VAE, settings where the decoder made less use of the latent code produced lower MG of the reconstruction loss on fixed sentences.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Selecting a self-supervised encoder by the highest MG of its gradient norm yielded linear-probe accuracy only about 0.41 percentage points below the best available encoder on average.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "For warning of transformer loss spikes, MG gave advance warning of nearly all spikes but was slightly worse than the simpler roughness baseline at an equal false-alarm rate.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Once a recurrent network learns to produce periodic motion, the MG local-dimension estimate computed from a single hidden neuron's activation time series is close to one, matching the dimension of a periodic orbit.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "In four-tone waveforms, MG distinguishes the underlying phase structure by returning values near one for harmonics of a single fundamental frequency and near four for independent frequencies.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "In an image classifier, freezing layers and pruning half of the weights both lower the MG of the weight norm, even though freezing concentrates updates into fewer directions while pruning spreads them across more.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "In a text variational autoencoder, the MG of reconstruction loss on fixed sentences is lower under training settings where the decoder depends less on the latent code.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "For transformer loss spikes in modular addition, an MG-based rule warned of 22 of 23 spikes in advance, whereas a log-loss roughness rule detected all 23 at the same false-alarm rate of 2.44 per 10,000 evaluated updates.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "When selecting among self-supervised MNIST encoders, choosing the encoder with the highest gradient-norm MG in each held-out run achieved test accuracy averaging only 0.41 percentage points below the best encoder in that set.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "When forecasting the activation of a hidden neuron in newly initialized networks, selecting a forecaster by MG yielded mean prediction errors similar to selecting by validation.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37957": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The best model-harness combination reached a mean success rate of 70.0%, while the best open-weight model reached only 52.4%, showing substantial headroom on the benchmark.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "A sizable share of failures in the instruction-bearing settings came from violating behavioral instructions even though the task outcome itself was achieved.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Agents often fail to elicit information only the user holds, with nearly a third of multi-turn attempts ending without consulting the user.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "No end-user harness is consistently best; averaged over models and settings they essentially match the bare harness, though individual model-harness-setting combinations differ substantially.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Instruction-following weaknesses are not uniform: violation rates vary by instruction category and by model, with response presentation, clarification, and process constraints violated most often.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The authors argue the benchmark's evaluation machinery is trustworthy, since human audits found the user simulator and LLM judges agreed with human review at high rates.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "MultiVerse is presented as the first benchmark to cover all eleven proposed design dimensions, scoring highest among compared benchmarks on the Agentic Benchmark Checklist.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Across the evaluated models and harnesses, GPT 6 Astra paired with OpenHands reaches the highest mean success rate at 70.0%, outperforming the best open-weight combination of Kimi K3 with OpenClaw at 52.4%.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "On tasks with behavioral steering instructions, 30.6% of failed attempts satisfy the required task outcomes but fail because they break instructions governing how the task should be carried out.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Among the behavioral instruction categories, agents most frequently violate constraints on response content and presentation, clarification and assumptions, and process constraints.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Agents frequently fail to elicit missing user-held information in multi-turn tasks, with 29.5% of multi-turn attempts finishing after one turn without consulting the user.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "No single harness consistently outperforms the others, as end-user harnesses average nearly the same performance as a bare harness even though specific model, harness, and task-setting combinations exhibit large gains and losses.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Overall model rankings remain largely consistent across harnesses, preserving the bare-harness pairwise ordering in 251 of 264 comparisons with no model shifting by more than two places.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "MultiVerse achieves the highest score among the six benchmarks assessed on the Agentic Benchmark Checklist, fulfilling 28 of 33 applicable items.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37955": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "BeliefAct achieves the best overall results on DUET-Bench, with the highest success rate, fewest rounds, and lowest interaction cost compared to all baselines.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Under tighter round budgets, BeliefAct's efficiency advantage becomes more pronounced, completing significantly more episodes than every baseline within 60 rounds.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "The efficiency gains on dynamic tasks arise specifically after the robot first observes an external change, which the authors take as evidence that the gains come from belief revision rather than generic exploration.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Ablations show each component of the belief representation and transition mechanism contributes, with every ablated variant performing worse than the full method on dynamic tasks.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Audits against simulator ground truth indicate the maintained beliefs track incoming evidence, with probability on the true answer and top-1 accuracy rising after relevant observations.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The same belief interface transfers to two-agent cooperation on C-WAH, reaching full completion with the fewest steps and shortest travel distance.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "The authors acknowledge that the zero-shot belief weights act as relative rankings rather than calibrated posteriors, with overconfidence on open-ended rules and premature commitment on irreversible actions.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Across all 240 episodes of DUET-Bench, BeliefAct achieves the highest overall success rate (86.7%), the fewest rounds (61.4), and the lowest interaction cost (169.7 m) compared to all baselines.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Under stricter budgets of 40 and 60 rounds on DUET-Bench, BeliefAct finishes substantially more episodes than every baseline, completing 75.0% within 60 rounds versus 65.0–67.5% for baselines.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "On dynamic tasks, BeliefAct widens its efficiency advantage to 44.1 rounds and 125.3 m of cost, saving 4.5 to 12.0 rounds over all baselines including symbolic planning with HUME.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Phase analysis on dynamic tasks shows that BeliefAct's round reductions emerge specifically after the robot first observes an external change, while all methods take similar rounds beforehand.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Ablation experiments on dynamic tasks demonstrate that full BeliefAct outperforms every ablated variant across success rate (91.7%), mean rounds (44.1), and interaction cost (125.3 m).",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Audits against simulator ground truth show that BeliefAct's probability weights function mainly as relative confidence rankings rather than calibrated posteriors, yet still aid action prioritization on dynamic tasks.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "BeliefAct's QA belief interface also transfers to two-agent cooperation on Communicative Watch-and-Help (C-WAH), reaching 100% completion with the fewest steps and shortest travel distance.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37664": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "Jev's pointwise graded mode (Score) is the most effective of its typed primitives and matches or beats the far more expensive GPT-4o-mini on many datasets.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Jev-Score significantly improves over BM25 on most datasets and is statistically indistinguishable from the strongest baseline on nearly half of them.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "List-based selection (Choice) performs very poorly for both Jev and GPT-4o-mini, often falling to or below the BM25 baseline, which the authors attribute to a fundamental flaw of listwise prompting over long contexts.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Supervised neural rerankers stay ahead on in-domain TREC DL data, but Jev-Score equals or surpasses them out of domain, showing robust zero-shot generalization.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Tournament decomposition improves Choice effectiveness over truncation but still overflows the context window on datasets with extremely long passages.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Jev is dramatically cheaper and faster than GPT-4o-mini on identical prompts, with up to 28× speedup and 80% cost reduction.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Jev's latency also compares favourably to heavy local neural rerankers, making it practical for production use.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Pointwise graded scoring (Score) is the most effective relevance evaluation paradigm for Jev, matching or outperforming frontier generative LLMs like GPT-4o-mini across many datasets.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c2",
+          "statement": "On reasoning-intensive BRIGHT benchmarks such as Earth Science and Biology, GPT-4o-mini maintains a clear effectiveness advantage over Jev, indicating that autoregressive reasoning still helps on complex multi-hop retrieval tasks.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Although supervised neural rerankers keep an advantage on in-domain datasets, Jev-Score equals or surpasses their effectiveness on out-of-domain retrieval benchmarks.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "List-based selection (Choice) performs poorly for both Jev and generative baselines, often lowering reranking effectiveness to near or below the initial BM25 baseline.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c5",
+          "statement": "As a fallback for context-limit overflows in list-based selection, tournament decomposition improves effectiveness over truncation but still fails with context-limit errors on datasets that have long-tail passage length distributions.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Compared to GPT-4o-mini on identical prompts, Jev achieves up to a 28x speedup and up to an 80% cost reduction while delivering comparable or stronger ranking effectiveness.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "In terms of inference latency, Jev is slower than lightweight cross-encoders like MiniLM but significantly faster than heavier local neural rerankers such as RankZephyr-7B and Setwise FLAN-T5.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37351": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The LoRA-adapted Qwen3-VL multimodal LLM gave the best extraction performance, reaching about 88% complete-record (All slots) recall and beating OCR-based and document-oriented approaches by roughly 8-10%.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Adding visual semantics (icon detection) to a purely rule/OCR-based pipeline markedly improves extraction, especially for the visually encoded activity field.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "OCR-based rule systems remain brittle because they depend on predefined keywords, regex rules and OCR quality, and icon-based solutions are sensitive to interface changes.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Document-oriented encoder-decoder models (Donut, Pix2Struct) enable competitive OCR-free extraction, exceeding 90% recall on numeric fields, but are comparatively weaker at activity recognition.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "DocVQA-finetuned checkpoints and jointly learned encoder-decoder alignment were essential; generic checkpoints or swapping in independently pretrained decoders produced unstable outputs.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Zero-shot prompting of a large general-purpose model (Mistral-24B) performed poorly, showing that task-specific adaptation is needed for schema-constrained extraction despite the model's much larger size.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "The ablation showed that enlarging LoRA adapter capacity consistently raises recall, but with diminishing returns per added trainable parameter.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Incorporating visual semantics substantially improves extraction robustness over purely rule-based OCR approaches, while document-oriented generative models enable competitive OCR-free extraction.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Learned encoder-decoder alignment is important for document-conditioned generation, because replacing Donut's jointly trained decoder with independently pretrained language decoders such as BART or GPT-2 produces unstable, repetitive outputs.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "A LoRA-adapted multimodal large language model achieves the highest overall accuracy at 88.1% all-slots recall, surpassing both OCR-based and document-oriented methods by approximately 8 to 10%.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "The weak performance of the zero-shot Mistral-24B baseline shows that general-purpose multimodal reasoning alone is insufficient for reliable schema-constrained key-value pair extraction without task-specific adaptation.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Increasing LoRA adapter capacity further improves extraction quality, although the gains show diminishing returns relative to the growth in trainable parameters, creating a trade-off between model complexity and efficiency.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Despite achieving the strongest overall extraction performance with parameter-efficient fine-tuning, adapted MLLMs remain computationally costly at inference time because autoregressive token generation scales with output sequence length.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37765": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "Instantiating SELF in Mailspring showed the architecture is feasible to add to a real, existing application without restructuring it, because each SELF part could reuse host facilities already present.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "In the 28-request evaluation, SELF admitted 13 of 23 genuine requests, activated 12 adaptations (10 working as requested) at a median of 7 minutes, and rejected all 5 adversarial requests quickly.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Many long-standing user requests turned out to need only small code changes, suggesting personalization of the long tail of individual needs becomes cheap.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "A conservative evolution boundary blocked many legitimate, highly-voted requests (notably those touching the protected sync engine), but these rejections provide evidence for deliberately widening the boundary over time.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "SELF matched human maintainers on technical feasibility judgments but lacked product judgment, building features maintainers had declined for product-level reasons, such as a redundant placebo button.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "Static checks and agent-generated tests were insufficient for runtime validation: two activated adaptations passed all checks yet remained partially broken in the running client.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Accumulating local adaptations will likely collide and must be managed as a family of variants, as even the small sample showed substantial structural overlap.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Instantiating the SELF reference architecture in Mailspring demonstrated that timely, effective user-guided adaptation under host control is achievable, rejecting all five adversarial and ten infeasible requests while implementing twelve of thirteen admitted requests—ten working as intended—within a median of seven minutes.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "The admitted adaptations required relatively compact, fast source-code edits, reaching an operational state in a median of seven minutes while modifying a median of five files and adding a median of 144 lines of feature code.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Enforcing a cautious evolution boundary lowers safety risks at the cost of blocking heavily demanded changes, yet those rejected requests still generate valuable empirical telemetry for platform owners.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Although SELF aligned with human maintainers on technical feasibility, it lacked an overarching product vision and deferred subjective or strategic design choices directly to end users.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Automated static verification and test checks alone could not guarantee runtime correctness, as two of the twelve activated adaptations still functioned only partially in the running application.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Even across a small set of twelve activated adaptations, substantial structural overlap emerged—with seven editing the same configuration file and three modifying the same sidebar module—pointing to downstream conflict and variant-management challenges.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Enabling practical user-guided evolution depends on more than stronger coding agents, requiring a broader transformation in how software is designed, governed, and trusted.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37588": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The authors present a new attack-tree-based quantitative security analysis that couples a high-level architectural analysis with a modular source-code analysis so that both design-level and implementation-level weaknesses are captured.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "The approach is sound in that the inferred attack tree contains every successful attack, but it is incomplete and may also include attacks that would not actually succeed.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "The authors replace Quac's coverage regions with the more general notion of coverage patches, because coverage regions depend only on the initial state and cannot express some implementation weaknesses precisely.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Applying the method to CoRReCt showed that using CoRReCt reduces the risk of an integrity (manipulation) attack from HIGH to MEDIUM, with the manipulation likelihood dropping from 5.875 to 2.366.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "The evaluation found the source-code verification to be the dominant cost (2733 s and 526 manual interactions) while attack-tree inference and analysis were cheap (38 s / 70 interactions and 5 s).",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The authors conclude the approach is feasible and that its scalability is entirely determined by the scalability of the chosen deductive verification tool.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Because Quac so far only handles functional properties, the analysis is limited to integrity and availability attacks, with confidentiality/information-flow attacks left as future work.",
+          "quoteFound": false
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Building on Quac, the authors introduce an attack-tree-based quantitative security analysis that combines high-level architectural analysis with modular low-level source-code analysis to capture both architectural and implementation weaknesses.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "The authors establish that their attack-tree inference is sound, guaranteeing that the resulting attack tree exhaustively includes every successful attack for the given architecture, attacker model, and implementation.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Because of gaps between the architectural model and the implementation as well as limitations of the verification tool, the inferred attack tree may also include attacks that are actually unsuccessful.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Applying the analysis to the CoRReCt comparator shows that exception attacks pose a low risk and that using CoRReCt reduces the risk of manipulation attacks from high to medium.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c5",
+          "statement": "In the CoRReCt evaluation, source-code verification is the most time-intensive step, whereas inferring and analyzing the attack trees is comparatively inexpensive.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "The evaluation demonstrates that the approach is feasible and that its scalability is determined entirely by the scalability of the chosen verification method.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Because the approach currently handles only functional properties, it can analyze integrity and availability attacks but does not yet address information-flow or confidentiality attacks.",
+          "quoteFound": false
+        }
+      ]
+    },
+    "arxiv-2611.37953": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The authors show that quantile-regression-based forecasting models cannot be guaranteed to meet even the global calibration requirement, whereas ACI attains global calibration but only partially satisfies the local calibration requirement.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "They derive an exact relationship (Proposition 1) showing that ACI's local coverage error is determined by the drift of its miscoverage level across the local window.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "They propose LACI, which weights past errors by local coverage error, and prove theoretically that under abrupt distribution changes it applies a stronger corrective update than ACI, improving local calibration.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Empirically, the assumption that a majority of ACI coverage failures involve abrupt local coverage errors holds, with roughly 62% of failures abrupt and condition (23) satisfied with p < 2 on all datasets.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Across nine energy datasets with an LSTM base model, LACI outperformed ACI, Weighted ACI, DtACI and AgACI on local calibration metrics in nearly all cases.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The local-calibration advantage of LACI holds regardless of the underlying neural forecasting architecture, including GRU and TCN.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "In an energy-market case study, better local calibration translated into lower imbalance/composite costs for LACI in the majority of evaluated cases.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Quantile regression models do not consistently meet even global calibration, whereas Adaptive Conformal Inference (ACI) achieves global calibration but satisfies local calibration only to a limited extent.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Empirically, ACI delivers stronger local calibration than standard quantile regression across the evaluated energy forecasting datasets.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Across all evaluated adaptation step sizes, ACI's local coverage error at coverage-failure points is systematically larger than its overall error in most instances.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Theoretical analysis demonstrates that under abrupt distribution shifts, Locally Adaptive Conformal Inference (LACI) applies a stronger corrective update than ACI and can therefore improve calibration within local operational windows.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Across nine real-world energy forecasting datasets, LACI improves local calibration over ACI and its variants, attaining the highest local prediction interval accuracy and the lowest local coverage error on eight of the nine datasets.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "LACI's local calibration gains over ACI and its variants generalize across neural forecasting architectures, consistently outperforming baselines when using both GRU and TCN models.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "In an electricity market case study, LACI's improved local calibration translates into lower imbalance penalty costs in five of the eight evaluated datasets.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37947": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The paper's main result is an algorithm achieving sublinear misclassification and abstention errors in the agnostic setting, against both oblivious and adaptive adversaries, for classes with bounded bracketing number witnessed by brackets of bounded VC dimension, without requiring knowledge of the distribution.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "Quantitatively, the algorithm bounds the expected excess misclassification error by roughly the square root of T^{1+alpha} times the log bracketing number, and the expected abstention error by T^{1-alpha} plus a logarithmic term in T scaled by the bracket class VC dimension.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Similar guarantees are extended to a censored variant where labels are revealed only on non-abstaining rounds and the learner must compete with the stricter benchmark OPTcen, at the cost of a worse lower-order abstention term.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Instantiating the general bound gives new and improved guarantees for halfspaces, improving on prior adaptive-adversary bounds in the realizable setting.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "The paper proves a new structural lemma bounding the bracketing number of compositions of classes, which depends on the bracketing numbers of the component classes and only the VC dimension of the combining class, enabling guarantees for intersections of halfspaces and threshold neural networks.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "A key technical contribution is showing that valid brackets with small disagreement probability can be constructed directly from adversarially contaminated sequences, avoiding the exponential cost of guessing the hidden i.i.d. subsequence.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "The authors note their approach does not resolve the open question of obtaining sublinear rates against adaptive adversaries for every VC class, because bracketing numbers can behave badly for general VC classes.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "The paper presents a distribution-independent online algorithm (Algorithm 1) that achieves sublinear excess misclassification error and sublinear abstention error against oblivious and adaptive adversaries, in both agnostic and realizable settings, for function classes with bounded bracketing numbers witnessed by brackets of bounded VC dimension.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "The paper extends quantitatively similar learning guarantees (Theorem 2 and Algorithm 2) to a censored-feedback variant where the learner observes labels only on non-abstained rounds and competes with the stricter best-in-class benchmark on those rounds.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "The author develops a bracketing technique (Lemma 7) using uniform convergence to construct valid brackets directly from adversarially contaminated sample sequences, avoiding the exponential complexity of guessing the hidden i.i.d. subsequence.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "The paper establishes a generic structural result (Lemma 2) bounding the ε-bracketing number of compositions of binary function classes in terms of the bracketing numbers of the inner classes and the VC dimension of the outer class.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Instantiating the generic framework for halfspaces in Rd (Corollary 1) yields new agnostic and realizable learning guarantees against oblivious and adaptive adversaries, improving upon prior realizable bounds against adaptive adversaries.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Combining the halfspace and composition bracketing bounds with the main theorem (Corollary 2) establishes new agnostic and realizable learning guarantees against any adversary for richer classes such as intersections of halfspaces and feed-forward neural networks with threshold activations.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.37458": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "The authors claim this is the first survey to treat prototype learning as a single unified field in medical imaging and to organize it with a dedicated design taxonomy.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "They introduce a three-dimensional Representation, Learning Strategy, and Utilization (R-L-U) taxonomy to formalize and categorize the design space of prototype models.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Applying PRISMA 2020, they screened a large corpus and coded 101 core papers drawn from 486 included medical imaging studies across diverse clinical tasks.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "They find that explicit part- or case-based explanations are rare among the core papers, and almost none verify that those explanations are faithful.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Their quantitative coding shows that design choices split sharply by clinical task, with classification favoring gradient-updated, visually explanatory prototypes and segmentation favoring on-the-fly support prototypes.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "They argue that interpretability is not an automatic consequence of adding prototypes but follows from deliberate architectural constraints and grounding.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "They propose a five-level evaluation protocol for prototype explanations and report that no existing study satisfies all of its levels.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "Medical imaging prototype learning research is heavily concentrated in classification and segmentation, which together represent 89.3% of the 486 reviewed studies.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "Analyzing the field through the proposed R-L-U taxonomy shows that prototype learning has evolved from a heuristic for scarce annotations into a foundational architectural principle.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Across the 101 core studies, deterministic, region-level, multi-prototype, and class-specific representations predominate, whereas learning and utilization strategies split sharply by clinical task.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Only 26 of the 101 core papers expose explicit part- or case-based explanations, and just four test whether those explanations are faithful.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "Explicit part- or case-based explanations remain largely confined to classification (17 of 22 studies), appearing in only 9 of 52 core studies in other tasks and in none of the 27 segmentation studies.",
+          "quoteFound": false
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Explanation evaluation is severely incomplete, with only one study testing whether explanations improve clinicians' decisions and no study covering all five recommended evaluation levels or even both faithfulness levels together.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Robustness to out-of-distribution cases is rarely built into medical prototype models, as only four of the 101 core studies explicitly detect or reject unknown inputs.",
+          "quoteFound": true
+        }
+      ]
+    },
+    "arxiv-2611.36639": {
+      "opus-5": [
+        {
+          "id": "opus-5-c1",
+          "statement": "When every layer maps into the tangent space at a single fixed point, the intervening exponential and logarithm maps cancel, so the whole hyperbolic stack is exactly equivalent to a Euclidean computation between an initial logarithm and a final exponential.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c2",
+          "statement": "The choice of averaging rule alone decides how much radial depth is passed on: a tangent-space average anchored at the origin grows linearly with the inputs' radius while the Fréchet mean/geodesic midpoint stays within a bounded distance of the root.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c3",
+          "statement": "Learned curvature is not identifiable from distance-based scores because rescaling coordinates and changing the temperature exactly compensate each other in attention or retrieval logits.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c4",
+          "statement": "Reported evidence on hyperbolic vision-language models suggests the output geometry contributes little: removing the final exponential map barely changed scores, and Euclidean models trained with the same hierarchy losses matched the scores and radial structure.",
+          "quoteFound": true
+        },
+        {
+          "id": "opus-5-c5",
+          "statement": "Reported gains from curvature reverse direction across tasks and environments at fixed model size, so averaged scores conceal the actual pattern.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c6",
+          "statement": "The authors derive a Lipschitz/stability bound for a hyperbolic layer in which sensitivity is amplified by a factor that grows with the output radius, and show that for same-chart stacks this factor need only be applied once at the final radius.",
+          "quoteFound": false
+        },
+        {
+          "id": "opus-5-c7",
+          "statement": "Using a larger radius trades off against angular precision, statistical generalization, and finite-precision arithmetic, so radius, dimension, precision, and sample size should be chosen jointly.",
+          "quoteFound": true
+        }
+      ],
+      "neon": [
+        {
+          "id": "neon-c1",
+          "statement": "The choice of averaging rule alone determines whether a graph layer preserves much of its neighbors' radial depth or pulls their combined representation back toward the root.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c2",
+          "statement": "When every layer in a hyperbolic network operates in the tangent space at the same fixed point, the intermediate coordinate changes cancel so the hidden stack reduces to a single Euclidean computation between its input and output maps.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c3",
+          "statement": "Because a hyperbolic distance loss can alter optimization gradients even when hidden layers reduce to Euclidean maps, empirical evaluation must separate the geometry of learned features from the geometry used to train them.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c4",
+          "statement": "Although the Einstein centroid and the Fréchet mean coincide at the geodesic midpoint for two equally weighted points, they diverge under unequal weights even when the points lie along a single geodesic.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c5",
+          "statement": "For a multi-layer stack sharing a single tangent chart, cancellation of intermediate chart transitions means the radius-dependent stability bound needs to be applied only once at the final output radius rather than compounding at every intermediate layer.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c6",
+          "statement": "Changing the decoder temperature can exactly cancel a change in curvature inside squared-distance attention or retrieval logits, leaving learned curvature ambiguous unless scale and temperature are fixed.",
+          "quoteFound": true
+        },
+        {
+          "id": "neon-c7",
+          "statement": "Because embedding radius affects triplet generalization bounds and determines when finite-precision arithmetic loses information, radius should be selected jointly with dimension, numerical precision, and sample size for a target error.",
+          "quoteFound": true
+        }
+      ]
+    }
+  },
+  "calls": [
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37881",
+      "at": "2026-11-30T21:28:30.766Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 996,
+      "cacheWriteTokens": 29523,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 11.073,
+      "usd": 0.320595,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37942",
+      "at": "2026-11-30T21:28:31.483Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1063,
+      "cacheWriteTokens": 27816,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 11.79,
+      "usd": 0.3052,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37917",
+      "at": "2026-11-30T21:28:36.787Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1366,
+      "cacheWriteTokens": 42862,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 367,
+      "seconds": 17.109,
+      "usd": 0.463235,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37957",
+      "at": "2026-11-30T21:28:44.460Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 863,
+      "cacheWriteTokens": 109938,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 12.97,
+      "usd": 1.12142,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37955",
+      "at": "2026-11-30T21:28:50.185Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1158,
+      "cacheWriteTokens": 31499,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 13.382,
+      "usd": 0.344405,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37938",
+      "at": "2026-11-30T21:28:52.891Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1867,
+      "cacheWriteTokens": 46177,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 980,
+      "seconds": 22.111,
+      "usd": 0.50891,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37664",
+      "at": "2026-11-30T21:28:54.746Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 929,
+      "cacheWriteTokens": 19943,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 10.27,
+      "usd": 0.22312,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37351",
+      "at": "2026-11-30T21:29:01.626Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1002,
+      "cacheWriteTokens": 15510,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 11.433,
+      "usd": 0.180615,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37765",
+      "at": "2026-11-30T21:29:04.558Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 944,
+      "cacheWriteTokens": 28371,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 11.658,
+      "usd": 0.307775,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37588",
+      "at": "2026-11-30T21:29:07.330Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1118,
+      "cacheWriteTokens": 24880,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 12.579,
+      "usd": 0.277215,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37947",
+      "at": "2026-11-30T21:29:18.632Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1231,
+      "cacheWriteTokens": 36896,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 14.065,
+      "usd": 0.4002,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37458",
+      "at": "2026-11-30T21:29:19.654Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 890,
+      "cacheWriteTokens": 116759,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 0,
+      "seconds": 12.319,
+      "usd": 1.190305,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.37953",
+      "at": "2026-11-30T21:29:22.185Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 1763,
+      "cacheWriteTokens": 39995,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 855,
+      "seconds": 20.556,
+      "usd": 0.44449,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "opus-5",
+      "paper": "arxiv-2611.36639",
+      "at": "2026-11-30T21:29:44.869Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "claude-opus-5",
+      "providerReturned": "anthropic",
+      "finishReason": "end_turn",
+      "inputTokens": 93,
+      "outputTokens": 2221,
+      "cacheWriteTokens": 30830,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 1236,
+      "seconds": 26.21,
+      "usd": 0.36429,
+      "usdSource": "price-list"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-attention",
+      "at": "2026-11-30T21:30:41.183Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 10400,
+      "outputTokens": 7103,
+      "reasoningTokens": 6528,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 56.307,
+      "usd": 0.137745,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-rag",
+      "at": "2026-11-30T21:30:46.622Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 18544,
+      "outputTokens": 6799,
+      "reasoningTokens": 6291,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 61.746,
+      "usd": 0.157617,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-cot",
+      "at": "2026-11-30T21:31:17.227Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 30874,
+      "outputTokens": 10759,
+      "reasoningTokens": 10206,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 92.351,
+      "usd": 0.254007,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-kan",
+      "at": "2026-11-30T21:32:12.020Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 39582,
+      "outputTokens": 7026,
+      "reasoningTokens": 6546,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 54.78,
+      "usd": 0.224136,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-rag-survey",
+      "at": "2026-11-30T21:32:14.909Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 34309,
+      "outputTokens": 11050,
+      "reasoningTokens": 10562,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 88.28,
+      "usd": 0.268677,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-react",
+      "at": "2026-11-30T21:33:15.426Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 30372,
+      "outputTokens": 19538,
+      "reasoningTokens": 18811,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 154.096,
+      "usd": 0.384186,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37917",
+      "at": "2026-11-30T21:33:15.898Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 30222,
+      "outputTokens": 7943,
+      "reasoningTokens": 7401,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 63.834,
+      "usd": 0.209811,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37938",
+      "at": "2026-11-30T21:34:02.238Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 33022,
+      "outputTokens": 6345,
+      "reasoningTokens": 5757,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 46.271,
+      "usd": 0.194241,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37942",
+      "at": "2026-11-30T21:34:12.871Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 20080,
+      "outputTokens": 7895,
+      "reasoningTokens": 7072,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 57.434,
+      "usd": 0.178665,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37881",
+      "at": "2026-11-30T21:34:52.336Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 21238,
+      "outputTokens": 19789,
+      "reasoningTokens": 19149,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 157.407,
+      "usd": 0.360549,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37957",
+      "at": "2026-11-30T21:35:22.687Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 77905,
+      "outputTokens": 9730,
+      "reasoningTokens": 9144,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 80.438,
+      "usd": 0.379665,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37955",
+      "at": "2026-11-30T21:35:35.154Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 21574,
+      "outputTokens": 10329,
+      "reasoningTokens": 9500,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 82.26,
+      "usd": 0.219657,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37664",
+      "at": "2026-11-30T21:35:59.933Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 14539,
+      "outputTokens": 7834,
+      "reasoningTokens": 7225,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 67.588,
+      "usd": 0.161127,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37351",
+      "at": "2026-11-30T21:36:35.334Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 10481,
+      "outputTokens": 9389,
+      "reasoningTokens": 8871,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 72.622,
+      "usd": 0.172278,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37765",
+      "at": "2026-11-30T21:36:47.184Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 19096,
+      "outputTokens": 9433,
+      "reasoningTokens": 8891,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 72.023,
+      "usd": 0.198783,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37588",
+      "at": "2026-11-30T21:37:33.803Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 17479,
+      "outputTokens": 11659,
+      "reasoningTokens": 11107,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 93.866,
+      "usd": 0.227322,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37947",
+      "at": "2026-11-30T21:37:54.325Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 25253,
+      "outputTokens": 8290,
+      "reasoningTokens": 7738,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 66.946,
+      "usd": 0.200109,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37953",
+      "at": "2026-11-30T21:38:15.272Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 29681,
+      "outputTokens": 11504,
+      "reasoningTokens": 11007,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 99.931,
+      "usd": 0.261603,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.36639",
+      "at": "2026-11-30T21:38:51.674Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 21225,
+      "outputTokens": 6806,
+      "reasoningTokens": 6248,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 57.342,
+      "usd": 0.165765,
+      "usdSource": "response"
+    },
+    {
+      "grader": "neon",
+      "paper": "arxiv-2611.37458",
+      "at": "2026-11-30T21:39:08.910Z",
+      "ok": true,
+      "reason": null,
+      "modelReturned": "google/gemini-4-neon",
+      "providerReturned": "google-ai-studio",
+      "finishReason": "stop",
+      "inputTokens": 78841,
+      "outputTokens": 11033,
+      "reasoningTokens": 10428,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "seconds": 95.081,
+      "usd": 0.402018,
+      "usdSource": "response"
+    }
+  ]
+}

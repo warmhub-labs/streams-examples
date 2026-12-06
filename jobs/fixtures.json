@@ -1,0 +1,10 @@
+{
+  "captureId": "82da3f63-9904-487e-a713-009da0a3399d",
+  "capturedAt": "2026-12-04T00:00:00Z",
+  "items": [
+    { "itemId": "http-core", "input": { "kind": "url", "value": "https://github.com/httpwg/http-core" } },
+    { "itemId": "cache-tests", "input": { "kind": "url", "value": "https://github.com/http-tests/cache-tests" } },
+    { "itemId": "http-extensions", "input": { "kind": "url", "value": "https://github.com/httpwg/http-extensions" } },
+    { "itemId": "javascript-proposals", "input": { "kind": "url", "value": "https://github.com/tc39/proposals" } }
+  ]
+}

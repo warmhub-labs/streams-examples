@@ -1,0 +1,204 @@
+{
+  "chosen": "2026-11-28",
+  "howChosen": "Each passage was read from the source itself, never from an arm's output: arXiv passages from the paper's LaTeX source (arxiv.org/e-print), blog passages from the page's own HTML paragraphs, README passages from the raw README, the X Article's passage from the author's own copy of the essay (somethingbig.ai), the docsify passage from its Markdown file, the Bitcoin passage from the Nakamoto Institute's HTML copy, and the Shannon passage by eye from the scanned page image. Passages sit mid-document where possible, away from citations, links and mathematics, so that a miss is the arm's and not the passage's.",
+  "items": [
+    {
+      "id": "arxiv-attention",
+      "modality": "arxiv",
+      "locator": "https://arxiv.org/abs/1706.03762v1",
+      "title": "Attention Is All You Need",
+      "author": "Vaswani",
+      "passage": "To improve computational performance for tasks involving very long sequences, self-attention could be restricted to considering only a neighborhood of size",
+      "why": "2017 paper, no HTML version expected for v1; passage in section 4, after a table"
+    },
+    {
+      "id": "arxiv-rag",
+      "modality": "arxiv",
+      "locator": "https://arxiv.org/abs/2005.11401v1",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "author": "Lewis",
+      "passage": "RAG is able to generate correct answers even when the correct answer is not present in any of the retrieved documents",
+      "why": "2020 paper; passage in the results section, beside tables"
+    },
+    {
+      "id": "arxiv-cot",
+      "modality": "arxiv",
+      "locator": "https://arxiv.org/abs/2201.11903v1",
+      "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+      "author": "Wei",
+      "passage": "a chain of thought allows language models to decompose a multi-step problem into intermediate steps that are solved individually",
+      "why": "2022 paper, two-column; passage beside a figure"
+    },
+    {
+      "id": "arxiv-react",
+      "modality": "arxiv",
+      "locator": "https://arxiv.org/abs/2210.03629v1",
+      "title": "Synergizing Reasoning and Acting in Language Models",
+      "author": "Yao",
+      "passage": "derail the model thinking trajectory and give model a hard time to recover and reformulate thoughts",
+      "why": "2022 paper; passage inside a list in the experiments section"
+    },
+    {
+      "id": "arxiv-rag-survey",
+      "modality": "arxiv",
+      "locator": "https://arxiv.org/abs/2312.10997v1",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "author": "Gao",
+      "passage": "The dual significance of this approach lies in concentrating the display of the most relevant information in the retrieval results by reducing the content of individual documents and filtering entire documents",
+      "why": "December 2023, HTML version expected; long survey; passage near an equation"
+    },
+    {
+      "id": "arxiv-kan",
+      "modality": "arxiv",
+      "locator": "https://arxiv.org/abs/2404.19756v1",
+      "title": "KAN: Kolmogorov-Arnold Networks",
+      "author": "Liu",
+      "passage": "can be written as a finite composition of continuous functions of a single variable and the binary operation of addition",
+      "why": "2024, HTML version expected; mathematics-heavy; passage beside display equations"
+    },
+    {
+      "id": "blog-weng-agents",
+      "modality": "blog",
+      "locator": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "title": "LLM Powered Autonomous Agents",
+      "author": "Lilian Weng",
+      "passage": "while the LLM-based evaluation concluded that GPT-4 and ChemCrow perform nearly equivalently, human evaluations with experts oriented towards the completion and chemical correctness of the solutions showed that ChemCrow outperforms GPT-4 by a large margin",
+      "why": "static site with code and figures; passage two-thirds down"
+    },
+    {
+      "id": "blog-graham-superlinear",
+      "modality": "blog",
+      "locator": "https://paulgraham.com/superlinear.html",
+      "title": "Superlinear Returns",
+      "author": "Paul Graham",
+      "passage": "It's only useful to believe that a company will do well if most other investors don't",
+      "why": "table layout, paragraphs split by <br>; the byline is not on the page"
+    },
+    {
+      "id": "blog-anthropic-agents",
+      "modality": "blog",
+      "locator": "https://www.anthropic.com/research/building-effective-agents",
+      "title": "Building effective agents",
+      "author": "Barry Zhang",
+      "passage": "They're common patterns that developers can shape and combine to fit different use cases",
+      "why": "framework-built page, served rendered"
+    },
+    {
+      "id": "blog-willison-injection",
+      "modality": "blog",
+      "locator": "https://simonwillison.net/2023/Apr/14/worst-that-can-happen/",
+      "title": "Prompt injection: What's the worst that can happen?",
+      "author": "Simon Willison",
+      "passage": "won't produce a link that exfiltrates data, based on the user asking for a summary of their latest email messages through one plugin",
+      "why": "server-rendered blog; curly apostrophe in the passage"
+    },
+    {
+      "id": "blog-mollick-centaurs",
+      "modality": "blog",
+      "locator": "https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged",
+      "title": "Centaurs and Cyborgs on the Jagged Frontier",
+      "author": "Ethan Mollick",
+      "passage": "Centaurs have a strategic division of labor, switching between AI and human tasks, allocating responsibilities based on the strengths and capabilities of each entity",
+      "why": "Substack, with a public post API"
+    },
+    {
+      "id": "blog-fowler-microservices",
+      "modality": "blog",
+      "locator": "https://martinfowler.com/articles/microservices.html",
+      "title": "Microservices",
+      "author": "Martin Fowler",
+      "passage": "At the most abstract level, it means that the conceptual model of the world will differ between systems",
+      "why": "long article with sidebars"
+    },
+    {
+      "id": "github-nanogpt",
+      "modality": "github",
+      "locator": "https://github.com/karpathy/nanoGPT",
+      "title": "nanoGPT",
+      "author": "karpathy",
+      "passage": "This creates a train.bin and val.bin in that data directory. Now it is time to train your GPT",
+      "why": "README with code blocks; passage right after one"
+    },
+    {
+      "id": "github-ripgrep",
+      "modality": "github",
+      "locator": "https://github.com/BurntSushi/ripgrep",
+      "title": "ripgrep",
+      "author": "BurntSushi",
+      "passage": "It can replace many use cases served by other search tools because it contains most of their features and is generally faster",
+      "why": "long README; passage in a list, wrapped across source lines"
+    },
+    {
+      "id": "github-llm",
+      "modality": "github",
+      "locator": "https://github.com/simonw/llm",
+      "title": "llm",
+      "author": "simonw",
+      "passage": "Use LLM to run prompts or start chats against an arbitrary OpenAI-compatible Chat Completions endpoint",
+      "why": "long README with many code blocks"
+    },
+    {
+      "id": "github-markitdown",
+      "modality": "github",
+      "locator": "https://github.com/microsoft/markitdown",
+      "title": "markitdown",
+      "author": "microsoft",
+      "passage": "The markitdown-ocr plugin adds OCR support to PDF, DOCX, PPTX, and XLSX converters, extracting text from embedded images using LLM Vision",
+      "why": "README with tables and code"
+    },
+    {
+      "id": "github-flask",
+      "modality": "github",
+      "locator": "https://github.com/pallets/flask",
+      "title": "flask",
+      "author": "pallets",
+      "passage": "Flask offers suggestions, but doesn't enforce any dependencies or project layout",
+      "why": "short README"
+    },
+    {
+      "id": "x-article-shumer",
+      "modality": "x-article",
+      "locator": "https://x.com/i/article/2021095128832622592",
+      "title": "Something Big Is Happening",
+      "author": "Matt Shumer",
+      "passage": "AI isn't replacing one specific skill. It's a general substitute for cognitive work",
+      "why": "an X Article (wrapped by https://x.com/mattshumer_/status/2021256989876109403); the passage is from the author's own copy, assumed to match"
+    },
+    {
+      "id": "js-docsify-quickstart",
+      "modality": "js-page",
+      "locator": "https://docsify.js.org/#/quickstart",
+      "title": "Quick start",
+      "author": null,
+      "passage": "After the init is complete, you can see the file list in the ./docs subdirectory",
+      "why": "built by JavaScript in the browser: the page served is a shell and the text is a Markdown file it loads"
+    },
+    {
+      "id": "pdf-bitcoin",
+      "modality": "pdf",
+      "locator": "https://bitcoin.org/bitcoin.pdf",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "author": "Satoshi Nakamoto",
+      "passage": "To implement a distributed timestamp server on a peer-to-peer basis, we will need to use a proof-of-work system similar to Adam Back",
+      "why": "a PDF with a text layer, outside arXiv"
+    },
+    {
+      "id": "pdf-shannon-scan",
+      "modality": "pdf",
+      "locator": "https://archive.org/download/bstj27-3-379/bstj27-3-379.pdf",
+      "title": "A Mathematical Theory of Communication",
+      "author": "Shannon",
+      "passage": "One feels, for example, that two punched cards should have twice the capacity of one for information storage, and two identical channels twice the capacity of one for transmitting information",
+      "why": "a scan with no text layer (pdffonts lists no fonts), 45 pages, 18 MB: needs OCR"
+    },
+    {
+      "id": "probe-nyt",
+      "modality": "probe",
+      "locator": "https://www.nytimes.com/2023/12/27/business/media/new-york-times-open-ai-microsoft-lawsuit.html",
+      "title": null,
+      "author": null,
+      "passage": null,
+      "why": "a probe for the block question only (paywall or refusal); outside the bar, since its words are not public to choose a passage from"
+    }
+  ]
+}
