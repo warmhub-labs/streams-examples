@@ -14,6 +14,7 @@ See what your agent can do with the things you save in [Streams](https://streams
 | [Lists](jobs/lists/README.md) | A bounded selection for something you want to do. Read it back with the kit while the web page is pending. |
 | [Primers](jobs/primers/README.md) | An explanation of a subject that uses public research and your saved items. |
 | [Briefs](jobs/briefs/README.md) | A comparison or other synthesis that answers a question across saves. Run this job on request. |
+| [Importing saves](import/README.md) | Agent-driven import from bookmarks, exports, or Slack links into JSONL and receipt-first `capture.v1` delivery (`import/capture.mjs`). |
 
 ## Trials
 
